@@ -16,6 +16,7 @@ Cisco OpenH264 and every available FFmpeg H.264 encoder — from 720p to 2160p.
 | `paper/` | A React interactive paper with KaTeX equations, Recharts comparisons, a live in-browser encoder, and the searchable Codec Index table. |
 | `benchmarks/` | Deterministic I420 fixture generator, benchmark harness for WVC GPU/CPU, x264, Cisco OpenH264 and all available FFmpeg H.264 encoders (libx264, libx264rgb and probed hardware paths), and published results. |
 | `scripts/` | Quality-of-life commands (build, start, dev, lint, format, typecheck, validate, test, bench, doctor, clean, reinstall, codec demo). |
+| `.github/workflows/` | GitHub Actions: build the paper with Deno and deploy it to GitHub Pages. |
 
 ## Highlights
 
@@ -233,6 +234,14 @@ deno task dev       # Vite dev server at http://127.0.0.1:5173
 The live demo needs WebGPU for the GPU backend; if no adapter is available it transparently uses the
 bit-exact CPU backend. Headless Chromium often exposes `navigator.gpu` without an adapter; use a
 regular Chrome/Edge window or Deno with `--unstable-webgpu` for GPU rendering/tests.
+
+### Deployment
+
+`.github/workflows/deploy.yml` builds the interactive paper with Deno and deploys `paper/dist/` to
+GitHub Pages on every push to `main` (and on manual `workflow_dispatch`). In the repository settings,
+set **Pages → Build and deployment → Source** to **GitHub Actions** once. The workflow passes the
+Pages `base_path` to Vite (`--base`), so project pages (`https://<org>.github.io/<repo>/`) and custom
+domains both work.
 
 ## Testing and verification
 

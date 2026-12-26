@@ -69,6 +69,8 @@ First public release of WVC: WebGPU/WGSL H.264/AVC codec, benchmark harness and 
   - Deno tasks and scripts: `build`, `start`, `dev`, `lint`, `format`, `format:check`, `typecheck`,
     `validate`, `test`, `bench`, `doctor`, `clean`, `reinstall`, `codec:demo`.
   - Biome formatting/linting, Vite React build, static `Deno.serve` server.
+  - GitHub Actions deployment workflow (`.github/workflows/deploy.yml`) builds the paper with Deno
+    and publishes `paper/dist/` to GitHub Pages.
   - `LICENSE` (MIT, BanguDevClub), `README.md`, `AGENTS.md`, `CHANGELOG.md`,
     `CODE_OF_CONDUCT.md`, `CONTRIBUTING.md`, `SECURITY.md`.
 
