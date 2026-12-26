@@ -1,0 +1,39 @@
+{
+  "nodeModulesDir": "auto",
+  "compilerOptions": {
+    "jsx": "react-jsx",
+    "jsxImportSource": "react",
+    "strict": true,
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "dom.asynciterable",
+      "deno.ns",
+      "deno.webgpu",
+      "deno.web",
+      "esnext"
+    ]
+  },
+  "tasks": {
+    "build": "deno run -A scripts/build.ts",
+    "start": "deno run -A scripts/start.ts",
+    "dev": "deno run -A scripts/dev.ts",
+    "lint": "deno run -A scripts/lint.ts",
+    "format": "deno run -A scripts/format.ts",
+    "format:check": "deno run -A scripts/format.ts --check",
+    "typecheck": "deno run -A scripts/typecheck.ts",
+    "validate": "deno run -A scripts/validate.ts",
+    "test": "deno run -A --unstable-webgpu scripts/test.ts",
+    "bench": "deno run -A --unstable-webgpu scripts/bench.ts",
+    "doctor": "deno run -A scripts/doctor.ts",
+    "clean": "deno run -A scripts/clean.ts",
+    "reinstall": "deno run -A scripts/reinstall.ts",
+    "codec:demo": "deno run -A --unstable-webgpu scripts/codec-demo.ts"
+  },
+  "fmt": {
+    "exclude": ["paper/dist", "paper/src/data/benchmark-results.ts", "codec/src/gpu/wgsl"]
+  },
+  "lint": {
+    "include": ["codec", "scripts", "benchmarks", "paper/src"]
+  }
+}

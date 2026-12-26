@@ -1,0 +1,8 @@
+node_modules/
+paper/dist/
+benchmarks/.cache/
+benchmarks/results/*.264
+benchmarks/results/*.yuv
+coverage/
+.DS_Store
+*.log

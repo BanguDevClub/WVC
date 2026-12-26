@@ -1,0 +1,22 @@
+{
+  "name": "wvc",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WVC — WebGPU/WGSL H.264/AVC (Baseline subset) codec, benchmarks and interactive paper",
+  "license": "MIT",
+  "dependencies": {
+    "katex": "0.16.21",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "recharts": "2.15.4"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "1.9.4",
+    "@types/katex": "0.16.7",
+    "@types/react": "18.3.18",
+    "@types/react-dom": "18.3.5",
+    "@vitejs/plugin-react": "4.3.4",
+    "typescript": "5.7.3",
+    "vite": "6.1.0"
+  }
+}
